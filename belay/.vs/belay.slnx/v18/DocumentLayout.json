@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tigist\\source\\repos\\belay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\placeorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:placeorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\paymentforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:paymentforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA41B343-60CC-4FB9-B1B2-3E660FD91E80}|..\\MyApp.API\\MyApp.API.csproj|c:\\users\\tigist\\source\\repos\\myapp.api\\service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA41B343-60CC-4FB9-B1B2-3E660FD91E80}|..\\MyApp.API\\MyApp.API.csproj|c:\\users\\tigist\\source\\repos\\myapp.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\hana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:hana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\cartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:cartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\paymentforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:paymentforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\paymentforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:paymentforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\cartform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:cartform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\cartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:cartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\hana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:hana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\deliveryform3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:deliveryform3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|c:\\users\\tigist\\source\\repos\\belay\\desert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AD897E-5AEF-472C-E21B-1700F9F100EE}|belay.csproj|solutionrelative:desert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\ApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClient.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\ApiClient.cs",
+              "RelativeToolTip": "ApiClient.cs",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAlwK0BAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T14:04:54.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\MyApp.API\\Service\\OrderService.cs",
+              "RelativeDocumentMoniker": "..\\MyApp.API\\Service\\OrderService.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\MyApp.API\\Service\\OrderService.cs",
+              "RelativeToolTip": "..\\MyApp.API\\Service\\OrderService.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAgwAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:59:45.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\MyApp.API\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "..\\MyApp.API\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\MyApp.API\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "..\\MyApp.API\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:59:12.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "hana.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\hana.cs",
+              "RelativeDocumentMoniker": "hana.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\hana.cs",
+              "RelativeToolTip": "hana.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:48:22.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartForm.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.cs",
+              "RelativeDocumentMoniker": "CartForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.cs",
+              "RelativeToolTip": "CartForm.cs",
+              "ViewState": "AgIAAN8BAAAAAAAAAAAhwPIBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:47:49.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReceiptForm.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\ReceiptForm.cs",
+              "RelativeDocumentMoniker": "ReceiptForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\ReceiptForm.cs",
+              "RelativeToolTip": "ReceiptForm.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwEAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:42:17.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReceiptForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\ReceiptForm.cs",
+              "RelativeDocumentMoniker": "ReceiptForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\ReceiptForm.cs [Design]",
+              "RelativeToolTip": "ReceiptForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:42:07.414Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaymentForms.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.Designer.cs",
+              "RelativeDocumentMoniker": "PaymentForms.Designer.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.Designer.cs",
+              "RelativeToolTip": "PaymentForms.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:41:08.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentForms.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.cs",
+              "RelativeDocumentMoniker": "PaymentForms.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.cs [Design]",
+              "RelativeToolTip": "PaymentForms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:41:00.474Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "CustomerForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.cs [Design]",
+              "RelativeToolTip": "CustomerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:40:28.96Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.Designer.cs",
+              "RelativeDocumentMoniker": "CustomerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.Designer.cs",
+              "RelativeToolTip": "CustomerForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:38:29.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.Designer.cs",
+              "RelativeDocumentMoniker": "CartForm.Designer.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.Designer.cs",
+              "RelativeToolTip": "CartForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:38:18.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "hana.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\hana.cs",
+              "RelativeDocumentMoniker": "hana.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\hana.cs [Design]",
+              "RelativeToolTip": "hana.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:36:24.101Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeliveryForm3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\DeliveryForm3.cs",
+              "RelativeDocumentMoniker": "DeliveryForm3.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\DeliveryForm3.cs [Design]",
+              "RelativeToolTip": "DeliveryForm3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:36:12.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Desert.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\Desert.cs",
+              "RelativeDocumentMoniker": "Desert.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\Desert.cs",
+              "RelativeToolTip": "Desert.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:35:03.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentForms.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.cs",
+              "RelativeDocumentMoniker": "PaymentForms.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\PaymentForms.cs",
+              "RelativeToolTip": "PaymentForms.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwCQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:29:48.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "CustomerForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CustomerForm.cs",
+              "RelativeToolTip": "CustomerForm.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAASwKIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:26:59.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlaceOrderForm.cs",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\PlaceOrderForm.cs",
+              "RelativeDocumentMoniker": "PlaceOrderForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\PlaceOrderForm.cs",
+              "RelativeToolTip": "PlaceOrderForm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAJYBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:26:00.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.cs",
+              "RelativeDocumentMoniker": "CartForm.cs",
+              "ToolTip": "C:\\Users\\tigist\\source\\repos\\belay\\CartForm.cs [Design]",
+              "RelativeToolTip": "CartForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:25:21.155Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

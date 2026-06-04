@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MyApp.API/MyApp.API.csproj" Id="ca41b343-60cc-4fb9-b1b2-3e660fd91e80" />
+  <Project Path="../MyCApp.DATA/MyCApp.DATA.csproj" Id="b4e997e7-30ff-4ba1-816d-efcd0440e28a" />
+  <Project Path="belay.csproj" />
+</Solution>

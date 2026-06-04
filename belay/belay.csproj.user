@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Burgers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeliveryForm3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DeliveryManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Desert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KitchenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="hana.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PayForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Timer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserManagmentForm2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Settingss.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KitchenManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OrderManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentForms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PlaceOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReceiptForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

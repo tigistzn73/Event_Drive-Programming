@@ -1,0 +1,14 @@
+C:\Users\tigist\source\repos\MyCApp.DATA\bin\Debug\net10.0\MyCApp.DATA.deps.json
+C:\Users\tigist\source\repos\MyCApp.DATA\bin\Debug\net10.0\MyCApp.DATA.runtimeconfig.json
+C:\Users\tigist\source\repos\MyCApp.DATA\bin\Debug\net10.0\MyCApp.DATA.dll
+C:\Users\tigist\source\repos\MyCApp.DATA\bin\Debug\net10.0\MyCApp.DATA.pdb
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.csproj.AssemblyReference.cache
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.AssemblyInfoInputs.cache
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.AssemblyInfo.cs
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.csproj.CoreCompileInputs.cache
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.dll
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\refint\MyCApp.DATA.dll
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.pdb
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\MyCApp.DATA.genruntimeconfig.cache
+C:\Users\tigist\source\repos\MyCApp.DATA\obj\Debug\net10.0\ref\MyCApp.DATA.dll

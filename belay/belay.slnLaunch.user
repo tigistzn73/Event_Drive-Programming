@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\MyApp.API\\MyApp.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "belay.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
